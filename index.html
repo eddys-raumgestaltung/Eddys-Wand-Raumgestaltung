@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eddy’s Wand & Raumgestaltung</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f4f2ef;
+      --dark: #1f1f1f;
+      --accent: #8a6a3f;
+      --soft: #e7e3dc;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Inter, sans-serif;
+      background: var(--bg);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 80px 20px;
+      text-align: center;
+      background: var(--soft);
+    }
+
+    header h1 {
+      font-family: "Playfair Display", serif;
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #444;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 80px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      font-family: "Playfair Display", serif;
+      font-size: 2rem;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 6px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+
+    .about {
+      max-width: 700px;
+      margin: auto;
+      text-align: center;
+      color: #444;
+    }
+
+    .cta {
+      background: var(--dark);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 30px;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: 500;
+    }
+
+    footer {
+      padding: 30px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Eddy’s Wand & Raumgestaltung</h1>
+  <p>Design & Strukturputze · Marmor & Betonoptik</p>
+</header>
+
+<section>
+  <h2>Leistungen</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Wand & Raumgestaltung</h3>
+      <p>Individuelle Oberflächen für Wohn- und Geschäftsräume. Ruhig, hochwertig, langlebig.</p>
+    </div>
+    <div class="card">
+      <h3>Design & Strukturputze</h3>
+      <p>Mineralische und dekorative Putze mit Charakter und Tiefe.</p>
+    </div>
+    <div class="card">
+      <h3>Marmor & Betonoptik</h3>
+      <p>Edle Spachteltechniken mit moderner, zeitloser Wirkung.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Über mich</h2>
+  <div class="about">
+    <p>
+      Ich bin Eddy – spezialisiert auf hochwertige Wand- und Raumgestaltung.
+      Mein Fokus liegt auf ruhigen Designs, sauberen Linien und echter Handwerksqualität.
+      Jedes Projekt wird persönlich betreut.
+    </p>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Kontakt</h2>
+  <p>Unverbindliche Anfrage – persönlich & unkompliziert</p>
+  <a href="mailto:kontakt.eddysdesign@proton.me">E-Mail schreiben</a>
+</section>
+
+<footer>
+  © 2026 Eddy’s Wand & Raumgestaltung
+</footer>
+
+</body>
+</html>
